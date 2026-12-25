@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canhbao-cap"
+version = "0.1.0"
+description = "Turns Vietnamese flash-flood and landslide bulletins into Common Alerting Protocol (CAP 1.2) messages"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Hoang Anh Vu" }]
+keywords = ["cap", "common alerting protocol", "vietnam", "flash flood", "landslide", "early warning"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Natural Language :: Vietnamese",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "lxml"]
+
+[project.scripts]
+canhbao-cap = "canhbao_cap.__main__:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
