@@ -1,0 +1,430 @@
+{
+ "note": "Typed the same way as bulletins.json, but after the reader was finished. Result of the first run, before any fix, is in ACCURACY.md.",
+ "bulletins": [
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2026/9/26/dbqg_lqsl_20260926_1730.pdf",
+   "number": "LQSL_805/17h30/DBQG",
+   "date": "26 tháng 9 năm 2026",
+   "closing": "17h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH ĐẮK LẮK\nVÀ KHÁNH HOÀ",
+   "past": "Trong 01 giờ qua (từ 16 giờ đến 17 giờ ngày 26/9), khu vực các tỉnh Đắk Lắk và Khánh Hoà đã có mưa vừa, mưa to như: Bông Krang3 62mm, Bông Krang2 53,2mm (Đắk Lắk); Khánh Bình 53,4mm (Khánh Hoà);...",
+   "rain": "Trong 06 giờ tới, khu vực các tỉnh Đắk Lắk và Khánh Hoà tiếp tục có mưa với lượng mưa tích lũy phổ biến từ 20-40mm, có nơi trên 60mm.",
+   "level": "Cấp 1.",
+   "expect": {
+    "issued": "2026-09-26T17:30:00+07:00",
+    "expires": "2026-09-26T23:30:00+07:00",
+    "levels": {
+     "Đắk Lắk": 1,
+     "Khánh Hòa": 1
+    },
+    "rain": {
+     "Đắk Lắk": [
+      20,
+      40,
+      60
+     ],
+     "Khánh Hòa": [
+      20,
+      40,
+      60
+     ]
+    }
+   },
+   "round": 1
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2026/9/27/dbqg_lqsl_20260927_2040.pdf",
+   "number": "LQSL_810/20h40/DBQG",
+   "date": "27 tháng 9 năm 2026",
+   "closing": "20h40",
+   "title": "TIN CẢNH BÁO LŨ QUÉT SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH\nĐẮK LẮK VÀ LÂM ĐỒNG",
+   "past": "Trong 02 giờ qua (từ 18 giờ đến 20 giờ ngày 27/9), khu vực các tỉnh Đắk Lắk và Lâm Đồng đã có mưa vừa, mưa to như: EahDing 67,4mm, Ea MDroh 53,8mm (Đắk Lắk); Đồng Nai Thượng - Cát Tiên 51,8mm, Hương Lâm - Đạ Tẻh 36,8mm (Lâm Đồng);...",
+   "rain": "Trong 06 giờ tới, khu vực các tỉnh trên tiếp tục có mưa với lượng mưa tích lũy phổ biến như sau: tỉnh Đắk Lắk có mưa 30-50mm, có nơi trên 100mm; tỉnh Lâm Đồng có mưa 20-40mm, có nơi trên 80mm.",
+   "level": "Cấp 1.",
+   "expect": {
+    "issued": "2026-09-27T20:40:00+07:00",
+    "expires": "2026-09-28T02:40:00+07:00",
+    "levels": {
+     "Đắk Lắk": 1,
+     "Lâm Đồng": 1
+    },
+    "rain": {
+     "Đắk Lắk": [
+      30,
+      50,
+      100
+     ],
+     "Lâm Đồng": [
+      20,
+      40,
+      80
+     ]
+    }
+   },
+   "round": 1
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2026/10/4/dbqg_lqsl_20261004_1530.pdf",
+   "number": "LQSL_832/15h30/DBQG",
+   "date": "04 tháng 10 năm 2026",
+   "closing": "15h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH SƠN LA, PHÚ THỌ\nVÀ LÀO CAI",
+   "past": "Trong 01 giờ qua (từ 14 giờ đến 15 giờ ngày 04/10), khu vực các tỉnh Sơn La, Phú Thọ và Lào Cai đã có mưa vừa, mưa to, có nơi mưa rất to như: Sập Xa 41,6mm (Sơn La); Hồ Trọng 59,6mm, Phong Phú 51,8mm (Phú Thọ); Phúc Sơn 60,6mm (Lào Cai);...",
+   "rain": "Trong 06 giờ tới, khu vực các tỉnh trên tiếp tục có mưa với lượng mưa tích lũy phổ biến từ 20-40mm, có nơi trên 80mm.",
+   "level": "Cấp 1.",
+   "expect": {
+    "issued": "2026-10-04T15:30:00+07:00",
+    "expires": "2026-10-04T21:30:00+07:00",
+    "levels": {
+     "Sơn La": 1,
+     "Phú Thọ": 1,
+     "Lào Cai": 1
+    },
+    "rain": {
+     "Sơn La": [
+      20,
+      40,
+      80
+     ]
+    }
+   },
+   "round": 1
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan1/2026/7/24/dbqg_lqsl_20260724_1830.pdf",
+   "number": "LQSL_396/18h30/DBQG",
+   "date": "24 tháng 7 năm 2026",
+   "closing": "18h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT, SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH BẮC BỘ",
+   "past": "Trong 24 giờ qua (từ 18 giờ ngày 23/7 đến 18 giờ ngày 24/7), khu vực các tỉnh Bắc Bộ có mưa vừa đến mưa to, có nơi mưa rất to như: Tà Tổng1 97,8mm (Lai Châu);...",
+   "rain": "Trong 03-06 giờ tới, khu vực các tỉnh trên tiếp tục có mưa với lượng mưa tích lũy phổ biến như sau: Lai Châu, Điện Biên, Sơn La, Lào Cai từ 10-30mm, có nơi trên 50mm; Tuyên Quang, Thái Nguyên, Phú Thọ và Cao Bằng mưa 30-50mm, có nơi trên 70mm.",
+   "level": "Cấp 1.",
+   "refuse": "area-unknown",
+   "round": 1
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2026/7/11/dbqg_lqsl_20260711_1330.pdf",
+   "number": "LQSL_321/13h30/DBQG",
+   "date": "11 tháng 7 năm 2026",
+   "closing": "13h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT, SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH LAI CHÂU,\nSƠN LA, LÀO CAI VÀ PHÚ THỌ",
+   "past": "Trong 24 giờ qua (từ 13 giờ ngày 10/7 đến 13 giờ ngày 11/7), khu vực các tỉnh Lai Châu, Sơn La, Lào Cai và Phú Thọ đã có mưa vừa, mưa to, có nơi mưa rất to như: Ka Lăng 129,2mm (Lai Châu); Mường Trai 237,6mm, Ít Ong 218mm (Sơn La);...",
+   "rain": "Trong 03-06 giờ tới, khu vực các tỉnh trên tiếp tục có mưa với lượng mưa tích lũy phổ biến từ 10-40mm, có nơi trên 60mm.",
+   "level": "Cấp 1.",
+   "expect": {
+    "issued": "2026-07-11T13:30:00+07:00",
+    "expires": "2026-07-11T19:30:00+07:00",
+    "levels": {
+     "Lai Châu": 1,
+     "Sơn La": 1,
+     "Lào Cai": 1,
+     "Phú Thọ": 1
+    },
+    "rain": {
+     "Lào Cai": [
+      10,
+      40,
+      60
+     ]
+    }
+   },
+   "round": 1
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan1/2026/7/26/dbqg_lqsl_20260726_1630.pdf",
+   "number": "LQSL_407/16h30/DBQG",
+   "date": "26 tháng 7 năm 2026",
+   "closing": "16h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT, SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA\nLŨ HOẶC DÒNG CHẢY TRÊN KHU VỰC TỈNH/THÀNH PHỐ\nĐÀ NẴNG VÀ ĐẮK LẮK",
+   "past": "Trong 02 giờ qua (từ 14 giờ đến 16 giờ ngày 26/7), khu vực các tỉnh/thành phố Đà Nẵng và Đắk Lắk đã có mưa vừa, mưa to như: Trung tâm GD-DN 05-06 65,4mm, Hoà Bắc 48,4mm (TP. Đà Nẵng); Đăk Phơi 40,8mm (Đắk Lắk);...",
+   "rain": "Trong 03-06 giờ tới, khu vực các tỉnh/thành phố trên tiếp tục có mưa với lượng mưa tích luỹ phổ biến từ 15-40mm, có nơi trên 70mm.",
+   "risk": "tại các tỉnh/thành phố trên, đặc biệt tại các xã/phường:\n- TP. Đà Nẵng: Bến Giằng, Hiệp Đức, P. Hải Vân, Thạnh Mỹ;\n- Đắk Lắk: Buôn Đôn, Đắk Phơi, Ea Bung, Liên Sơn Lắk, Yang Mao.",
+   "level": "Cấp 1.",
+   "expect": {
+    "issued": "2026-07-26T16:30:00+07:00",
+    "expires": "2026-07-26T22:30:00+07:00",
+    "levels": {
+     "Đà Nẵng": 1,
+     "Đắk Lắk": 1
+    },
+    "rain": {
+     "Đắk Lắk": [
+      15,
+      40,
+      70
+     ]
+    },
+    "communes": {
+     "Đà Nẵng": [
+      "Bến Giằng",
+      "Hiệp Đức",
+      "P. Hải Vân",
+      "Thạnh Mỹ"
+     ],
+     "Đắk Lắk": [
+      "Buôn Đôn",
+      "Đắk Phơi",
+      "Ea Bung",
+      "Liên Sơn Lắk",
+      "Yang Mao"
+     ]
+    }
+   },
+   "round": 1
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2026/10/3/dbqg_lqsl_20261003_0120.pdf",
+   "number": "LQSL_825/01h20/DBQG",
+   "date": "03 tháng 10 năm 2026",
+   "closing": "01h20",
+   "title": "TIN CẢNH BÁO LŨ QUÉT SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC TỈNH TUYÊN QUANG",
+   "past": "Trong 02 giờ qua (từ 23 giờ ngày 02/10 đến 01 giờ ngày 03/10), khu vực tỉnh Tuyên Quang đã có mưa vừa, mưa to, có nơi mưa rất to như: Tân Lập2 139mm, Tân Lập1 98mm, Tân Nam2 41,2mm,...",
+   "rain": "Trong 06 giờ tới, khu vực tỉnh Tuyên Quang tiếp tục có mưa với lượng mưa tích lũy phổ biến từ 20-50mm, có nơi trên 70mm.",
+   "risk": "tại tỉnh Tuyên Quang, đặc biệt tại các xã/phường: Tân Quang; Bắc Quang, Đồng Tâm, Hồ Thầu, Khuôn Lùng, Linh Hồ, Nậm Dịch, Quang Bình, Tân Trịnh, Thông Nguyên, Thượng Sơn, Tiên Nguyên, Vị Xuyên, Việt Lâm, Yên Thành.",
+   "level": "Cấp 1.",
+   "expect": {
+    "issued": "2026-10-03T01:20:00+07:00",
+    "expires": "2026-10-03T07:20:00+07:00",
+    "levels": {
+     "Tuyên Quang": 1
+    },
+    "rain": {
+     "Tuyên Quang": [
+      20,
+      50,
+      70
+     ]
+    },
+    "communes": {
+     "Tuyên Quang": [
+      "Tân Quang",
+      "Bắc Quang",
+      "Đồng Tâm",
+      "Hồ Thầu",
+      "Khuôn Lùng",
+      "Linh Hồ",
+      "Nậm Dịch",
+      "Quang Bình",
+      "Tân Trịnh",
+      "Thông Nguyên",
+      "Thượng Sơn",
+      "Tiên Nguyên",
+      "Vị Xuyên",
+      "Việt Lâm",
+      "Yên Thành"
+     ]
+    }
+   },
+   "round": 1
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2026/7/17/dbqg_lqsl_20260717_1830.pdf",
+   "number": "LQSL_353/18h30/DBQG",
+   "date": "17 tháng 7 năm 2026",
+   "closing": "18h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT, SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH LAI CHÂU,\nĐIỆN BIÊN, SƠN LA VÀ LÀO CAI",
+   "past": "Trong 24 giờ qua (từ 18 giờ ngày 16/7 đến 18 giờ ngày 17/7), khu vực các tỉnh Lai Châu, Điện Biên, Sơn La và Lào Cai  đã có mưa to đến rất to như: Phúc Than 179mm (Lai Châu);...",
+   "rain": "Trong 03-06 giờ tới, khu vực các tỉnh trên tiếp tục có mưa với lượng mưa tích lũy phổ biến như sau: Lai Châu 20-40mm, có nơi trên 90mm; Điện Biên, Sơn La và Lào Cai 15-30mm, có nơi trên 70mm.",
+   "level": "Cấp 1; Lai Châu và Lào Cai cấp 2.",
+   "expect": {
+    "issued": "2026-07-17T18:30:00+07:00",
+    "expires": "2026-07-18T00:30:00+07:00",
+    "levels": {
+     "Lai Châu": 2,
+     "Điện Biên": 1,
+     "Sơn La": 1,
+     "Lào Cai": 2
+    },
+    "rain": {
+     "Lai Châu": [
+      20,
+      40,
+      90
+     ],
+     "Lào Cai": [
+      15,
+      30,
+      70
+     ]
+    }
+   },
+   "round": 1
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan1/2025/10/26/dbqg_lqsl_20251026_2240.pdf",
+   "number": "LQSL_986/22h40/DBQG",
+   "date": "26 tháng 10 năm 2025",
+   "closing": "22h40",
+   "title": "TIN CẢNH BÁO LŨ QUÉT, SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH/THÀNH PHỐ TỪ\nQUẢNG TRỊ ĐẾN ĐẮK LẮK",
+   "past": "Trong 24 giờ qua (từ 22 giờ ngày 25/10 đến 22 giờ ngày 26/10), khu vực các tỉnh/thành phố từ Quảng Trị đến Đắk Lắk đã có mưa vừa, mưa to, đặc biệt có nơi mưa rất to như: Đập Thuỷ điện La Tó 284,4mm(Quảng Trị); Trà Dơn 596,8mm (TP. Đà Nẵng);...",
+   "rain": "Trong 03-06 giờ tới, khu vực các tỉnh trên tiếp tục có mưa với lượng mưa tích luỹ phổ biến như sau: Quảng Trị, Quảng Ngãi đến Đắk Lắk từ 10-30mm, có nơi trên 70mm; TP. Huế, TP. Đà Nẵng từ 30-70mm, có nơi trên 120mm.",
+   "level": "Cấp 1. TP. Đà Nẵng: Cấp 2",
+   "expect": {
+    "issued": "2025-10-26T22:40:00+07:00",
+    "expires": "2025-10-27T04:40:00+07:00",
+    "levels": {
+     "Quảng Trị": 1,
+     "Huế": 1,
+     "Đà Nẵng": 2,
+     "Quảng Ngãi": 1,
+     "Gia Lai": 1,
+     "Đắk Lắk": 1
+    },
+    "rain": {
+     "Gia Lai": [
+      10,
+      30,
+      70
+     ],
+     "Huế": [
+      30,
+      70,
+      120
+     ]
+    }
+   },
+   "round": 2
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2025/11/18/dbqg_lqsl_20251118_1030.pdf",
+   "number": "LQSL_1080/10h30/DBQG",
+   "date": "18 tháng 11 năm 2025",
+   "closing": "10h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT, SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH/THÀNH PHỐ\nTỪ HÀ TĨNH ĐẾN KHÁNH HÒA",
+   "past": "Trong 24 giờ qua (từ 10 giờ ngày 17/11 đến 10 giờ ngày 18/11), khu vực các tỉnh/thành phố từ Hà Tĩnh đến Khánh Hòa đã có mưa vừa, mưa to đến rất to như: Đò Điệm 87,4mm (Hà Tĩnh); Phước Hiệp 559,4mm (TP. Đà Nẵng); ...",
+   "rain": "Trong 03-06 giờ tới, khu vực các tỉnh/thành phố trên tiếp tục có mưa với lượng mưa tích lũy phổ biến như sau: khu vực từ Hà Tĩnh đến TP.Huế 10-30mm, có nơi 50mm; khu vực TP. Đà Nẵng đến Khánh Hòa 40-80mm, có nơi trên 100mm.",
+   "level": "Cấp 1; TP. Huế và TP. Đà Nẵng: Cấp 2.",
+   "expect": {
+    "issued": "2025-11-18T10:30:00+07:00",
+    "expires": "2025-11-18T16:30:00+07:00",
+    "levels": {
+     "Hà Tĩnh": 1,
+     "Quảng Trị": 1,
+     "Huế": 2,
+     "Đà Nẵng": 2,
+     "Quảng Ngãi": 1,
+     "Gia Lai": 1,
+     "Đắk Lắk": 1,
+     "Khánh Hòa": 1
+    },
+    "rain": {
+     "Quảng Trị": [
+      10,
+      30,
+      50
+     ],
+     "Gia Lai": [
+      40,
+      80,
+      100
+     ]
+    }
+   },
+   "round": 2
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2025/11/4/dbqg_lqsl_20251104_0630.pdf",
+   "number": "LQSL_1041/06h30/DBQG",
+   "date": "04 tháng 11 năm 2025",
+   "closing": "06h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT, SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH /THÀNH PHỐ\nTỪ HÀ TĨNH TỚI TP. ĐÀ NẴNG",
+   "past": "Trong 24 giờ qua (từ 06 giờ ngày 03/11 đến 06 giờ ngày 04/11), khu vực các tỉnh/thành phố từ Hà Tĩnh đến TP. Đà Nẵng có mưa to đến rất to như: Hoành Sơn 458mm (Hà Tĩnh);...",
+   "rain": "Trong 03-06 giờ tới, khu vực các tỉnh/thành phố trên tiếp tục có mưa với lượng mưa tích lũy phổ biến từ 20-50mm, có nơi trên 70mm.",
+   "level": "Cấp 1; TP. Đà Nẵng: Cấp 2; TP. Huế: Cấp 3.",
+   "expect": {
+    "issued": "2025-11-04T06:30:00+07:00",
+    "expires": "2025-11-04T12:30:00+07:00",
+    "levels": {
+     "Hà Tĩnh": 1,
+     "Quảng Trị": 1,
+     "Huế": 3,
+     "Đà Nẵng": 2
+    },
+    "rain": {
+     "Huế": [
+      20,
+      50,
+      70
+     ]
+    }
+   },
+   "round": 2
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2026/9/1/dbqg_lqsl_20260901_0730.pdf",
+   "number": "LQSL_645/07h30/DBQG",
+   "date": "01 tháng 9 năm 2026",
+   "closing": "07h30",
+   "title": "TIN CẢNH BÁO LŨ QUÉT SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC TỈNH QUẢNG TRỊ",
+   "past": "Trong 12 giờ qua (từ 19 giờ ngày 31/8 đến 07 giờ ngày 01/9), khu vực tỉnh Quảng Trị đã có mưa vừa, mưa to như: Tân Long 143,2mm, Lao Bảo 138,6mm, Hướng Việt 136mm;...",
+   "rain": "Trong 06 giờ tới, khu vực tỉnh Quảng Trị tiếp tục có mưa với lượng mưa tích lũy phổ biến từ 20-40mm, có nơi trên 80mm.",
+   "risk": "tại tỉnh Quảng Trị, đặc biệt tại các xã/phường: Đakrông, Hướng\nLập, Hướng Phùng, Lao Bảo, Tân Lập; A Dơi, Cam Lộ, Khe Sanh, Lìa, Tà Rụt.",
+   "level": "Cấp 1.",
+   "expect": {
+    "issued": "2026-09-01T07:30:00+07:00",
+    "expires": "2026-09-01T13:30:00+07:00",
+    "levels": {
+     "Quảng Trị": 1
+    },
+    "rain": {
+     "Quảng Trị": [
+      20,
+      40,
+      80
+     ]
+    },
+    "communes": {
+     "Quảng Trị": [
+      "Đakrông",
+      "Hướng Lập",
+      "Hướng Phùng",
+      "Lao Bảo",
+      "Tân Lập",
+      "A Dơi",
+      "Cam Lộ",
+      "Khe Sanh",
+      "Lìa",
+      "Tà Rụt"
+     ]
+    }
+   },
+   "round": 2
+  },
+  {
+   "url": "https://kttv.gov.vn/upload/thuyvan2/2026/8/11/dbqg_lqsl_20260811_0640.pdf",
+   "number": "LQSL_525/06h40/DBQG",
+   "date": "11 tháng 8 năm 2026",
+   "closing": "06h40",
+   "title": "TIN CẢNH BÁO LŨ QUÉT, SẠT LỞ ĐẤT, SỤT LÚN ĐẤT DO MƯA LŨ\nHOẶC DÒNG CHẢY TRÊN KHU VỰC CÁC TỈNH LAI CHÂU, ĐIỆN\nBIÊN, SƠN LA, PHÚ THỌ, QUẢNG TRỊ, QUẢNG NGÃI VÀ GIA LAI",
+   "past": "Trong 06 giờ qua (từ 00 giờ đến 06 giờ ngày 11/8), khu vực các tỉnh Lai Châu, Điện Biên, Sơn La, Quảng Trị, Quảng Ngãi và Gia Lai đã có mưa vừa, mưa to, có nơi mưa rất to như: Nậm Hăn1 79,8mm (Lai Châu);...",
+   "rain": "Trong 06 giờ tới, khu vực các tỉnh trên tiếp tục có mưa với lượng mưa tích lũy phổ biến như sau: Lai Châu, Điện Biên, Sơn La, Quảng Ngãi, Gia Lai từ 10-20mm, có nơi trên 50mm; Phú Thọ, Quảng Trị từ 20-50mm, có mưa trên 80mm.",
+   "level": "Cấp 1.",
+   "expect": {
+    "issued": "2026-08-11T06:40:00+07:00",
+    "expires": "2026-08-11T12:40:00+07:00",
+    "levels": {
+     "Lai Châu": 1,
+     "Điện Biên": 1,
+     "Sơn La": 1,
+     "Phú Thọ": 1,
+     "Quảng Trị": 1,
+     "Quảng Ngãi": 1,
+     "Gia Lai": 1
+    },
+    "rain": {
+     "Sơn La": [
+      10,
+      20,
+      50
+     ],
+     "Quảng Trị": [
+      20,
+      50,
+      80
+     ]
+    }
+   },
+   "round": 2
+  }
+ ]
+}
