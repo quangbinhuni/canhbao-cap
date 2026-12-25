@@ -70,6 +70,6 @@ A bulletin that is refused or read wrongly is the most useful report. Please giv
 
 ## Who
 
-Hoang Anh Vu, lecturer in environmental science, Quang Binh University, Vietnam. This is an individual project, not a service of the university or of any government agency. The first version was written with an AI coding assistant. It grew out of [Báo lũ bản](https://github.com/quangbinhuni/bao-lu-ban).
+Hoang Anh Vu, lecturer in environmental science, Quang Binh University, Vietnam. This is an individual project, not a service of the university or of any government agency. The first version was written with an AI coding assistant. It grew out of [Cảnh Báo Thiên Tai Bão Lũ](https://github.com/quangbinhuni/bao-lu-ban).
 
 MIT license.
